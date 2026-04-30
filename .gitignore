@@ -1,0 +1,21 @@
+# Python bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS system files
+.DS_Store
+
+# Temporary and editor files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Generated output
+output.json

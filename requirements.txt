@@ -1,0 +1,10 @@
+# requirements.txt — Diabetes Text Structurer
+# ==============================================
+# This project intentionally uses ONLY the Python standard library.
+# No external packages are required.
+#
+# The line below is a placeholder so tools like `pip install -r requirements.txt`
+# do not error out on an empty file.
+#
+# If you later decide to add colour to the terminal output, uncomment:
+# colorama==0.4.6
